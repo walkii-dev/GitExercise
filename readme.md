@@ -5,3 +5,5 @@
 ### mais um ###
 
 ### alterando ###
+
+### conflitou ###
